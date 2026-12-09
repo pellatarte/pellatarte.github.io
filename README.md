@@ -4,10 +4,10 @@
 
 ### Mes traces, mes preuves et mon auto-évaluation pour les 6 compétences du BUT Informatique
 
-[![Voir le site](https://img.shields.io/badge/Voir%20le%20site-8B78B5?style=for-the-badge&logo=githubpages&logoColor=white)](https://pellatarte.github.io)
-![HTML5](https://img.shields.io/badge/HTML5-9A89C3?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-B4DADF?style=for-the-badge&logo=css3&logoColor=2E2352)
-![JavaScript](https://img.shields.io/badge/JavaScript-65548E?style=for-the-badge&logo=javascript&logoColor=white)
+[![Voir le site](https://img.shields.io/badge/Voir%20le%20site-7A1F32?style=for-the-badge&logo=githubpages&logoColor=white)](https://pellatarte.github.io)
+![HTML5](https://img.shields.io/badge/HTML5-A34A5C?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-9FB0C5?style=for-the-badge&logo=css3&logoColor=10233F)
+![JavaScript](https://img.shields.io/badge/JavaScript-5E2634?style=for-the-badge&logo=javascript&logoColor=white)
 
 </div>
 
@@ -49,11 +49,11 @@ Le site est **statique** (HTML, CSS, JavaScript), sans framework, et hébergé a
 
 | Couleur | Code | Usage |
 | --- | --- | --- |
-| ![](https://img.shields.io/badge/-%20%20%20-9A89C3?style=flat-square) Lilas | `#9A89C3` | Bandeaux, accents |
-| ![](https://img.shields.io/badge/-%20%20%20-8B78B5?style=flat-square) Violet | `#8B78B5` | Grand cercle, boutons |
-| ![](https://img.shields.io/badge/-%20%20%20-B4DADF?style=flat-square) Bleu-vert | `#B4DADF` | Bulles de niveau, légendes |
-| ![](https://img.shields.io/badge/-%20%20%20-2E2352?style=flat-square) Encre | `#2E2352` | Texte |
-| ![](https://img.shields.io/badge/-%20%20%20-F0EDF4?style=flat-square) Fond | `#F0EDF4` | Arrière-plan |
+| ![](https://img.shields.io/badge/-%20%20%20-A34A5C?style=flat-square) Bordeaux clair | `#A34A5C` | Accents |
+| ![](https://img.shields.io/badge/-%20%20%20-7A1F32?style=flat-square) Bordeaux | `#7A1F32` | Bandeaux, grand cercle, boutons |
+| ![](https://img.shields.io/badge/-%20%20%20-9FB0C5?style=flat-square) Bleu marine clair | `#9FB0C5` | Bulles de niveau, légendes |
+| ![](https://img.shields.io/badge/-%20%20%20-10233F?style=flat-square) Bleu marine | `#10233F` | Texte, dégradés |
+| ![](https://img.shields.io/badge/-%20%20%20-F3EFF1?style=flat-square) Fond | `#F3EFF1` | Arrière-plan |
 
 Polices : **Cormorant Garamond** (titres, soulignés) et **Poppins** (texte).
 
@@ -63,4 +63,4 @@ Polices : **Cormorant Garamond** (titres, soulignés) et **Poppins** (texte).
 
 ---
 
-<div align="center"><sub>Fait avec soin et beaucoup de violet 💜</sub></div>
+<div align="center"><sub>Fait avec soin dans les couleurs bordeaux et bleu marine</sub></div>
